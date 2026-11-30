@@ -1,0 +1,6 @@
+*.txt
+*.[oa]
+*~
+*.log
+build/
+tmp/
